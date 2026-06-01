@@ -108,7 +108,7 @@ With gas still at 59% of WA generation and abundant solar and wind resources, We
 
 Complete data analysis report with 6 visualisations available on LinkedIn:  
 👉 [View on LinkedIn](https://www.linkedin.com/in/karma-yangden-480658289/)
-
+🔗 [View Looker Studio Dashboard](https://datastudio.google.com/reporting/cdb83f78-6ad6-47f5-867b-3445365d6060)
 ---
 
 *This project was completed as part of my data analytics portfolio using official Australian Government data.*
